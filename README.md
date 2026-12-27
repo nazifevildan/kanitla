@@ -44,3 +44,14 @@ Testler (anahtar gerekmez): `.\.venv\Scripts\python.exe -m unittest discover tes
 | Bütçenin altında mı kalındı? | Hayır, lisans giderleri aştı | |
 
 _Kodun hazırlanmasında yapay zekâ araçlarından yararlanılmıştır._
+
+## Demo
+Video: VIDEO_BAGLANTISI
+
+## Ölçüm sonucu (27 Aralık 2026, 10 soru, örnek rapor)
+- Cevap doğruluğu: %100 (7/7)
+- Uydurmama başarısı: %100 (3/3)
+- Kanıtlı ifade oranı: %100
+- Ortalama süre: 6,5 sn
+
+İlk ölçümlerde doğruluk %67 ve %57 çıktı. Nedeni, ajanın arama sonucunda sayfaların yalnızca ilk 200 karakterini görmesiydi; düzeltildi. Düzeltme aynı test sorularındaki hatalara bakılarak yapıldığı için %100, yeni belgelerdeki başarıyı garanti etmez.
