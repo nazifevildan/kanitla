@@ -46,7 +46,7 @@ Testler (anahtar gerekmez): `.\.venv\Scripts\python.exe -m unittest discover tes
 _Kodun hazırlanmasında yapay zekâ araçlarından yararlanılmıştır._
 
 ## Demo
-Video: VIDEO_BAGLANTISI
+Video: https://www.youtube.com/watch?v=QDvxItJm23E
 
 ## Ölçüm sonucu (27 Aralık 2026, 10 soru, örnek rapor)
 - Cevap doğruluğu: %100 (7/7)
