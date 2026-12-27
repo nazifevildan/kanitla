@@ -58,8 +58,13 @@ class CoreTest(unittest.TestCase):
     def test_fake_quote_is_rejected(self):
         self.assertEqual(status(quote="Yazılım lisansı giderleri bütçenin altında kaldı."), "alıntı bulunamadı")
 
+    def test_search_results_count_as_read(self):
+        self.assertEqual(status(read=False), "doğrulandı")
+
     def test_unread_page_is_rejected(self):
-        self.assertEqual(status(read=False), "alıntı bulunamadı")
+        answer = {"bulunamadi": False, "iddialar": [{"metin": "x", "sayfa_id": 1, "alinti": QUOTE}]}
+        rows, _ = core.run_agent(FakeModel([[("1", "cevapla", answer)]]), PAGES, "soru")
+        self.assertEqual(rows[0]["status"], "alıntı bulunamadı")
 
     def test_judge_can_reject(self):
         self.assertEqual(status(verdict="desteklemiyor"), "desteklenmiyor")
