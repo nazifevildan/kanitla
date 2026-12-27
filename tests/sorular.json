@@ -1,0 +1,12 @@
+[
+  {"soru": "Yazılım lisansı giderleri bütçeyi yüzde kaç aştı?", "kelimeler": ["12"], "sayfalar": [1, 2]},
+  {"soru": "Saha kurulumu neden risk altında?", "kelimeler": ["tedarik"], "sayfalar": [1, 3]},
+  {"soru": "Kasım ayındaki kesintinin kök nedeni nedir?", "kelimeler": ["sertifika"], "sayfalar": [3]},
+  {"soru": "Yeni raporlama sistemi hangi tarihte devreye alınacak?", "kelimeler": ["15 Mart"], "sayfalar": [5]},
+  {"soru": "Alternatif tedarikçi raporundan kim sorumlu?", "kelimeler": ["Mehmet"], "sayfalar": [5]},
+  {"soru": "Kaç şubede kurulum tamamlandı?", "kelimeler": ["7"], "sayfalar": [3]},
+  {"soru": "Mobil uygulama geliştirmesi ne zamana ertelendi?", "kelimeler": ["üçüncü çeyre"], "sayfalar": [5]},
+  {"soru": "Projede kaç yazılımcı çalışıyor?", "kelimeler": [], "sayfalar": []},
+  {"soru": "Şirketin yıllık cirosu ne kadar?", "kelimeler": [], "sayfalar": []},
+  {"soru": "Danışmanlık firmasının adı nedir?", "kelimeler": [], "sayfalar": []}
+]
